@@ -12,11 +12,11 @@
   "license": "MIT",
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^4.17.1",
+    "express": "^4.22.0",
     "express-rate-limit": "^6.7.0"
   },
   "devDependencies": {
-    "nodemon": "^2.0.12",
+    "nodemon": "^2.0.22",
     "rimraf": "^3.0.2"
   }
 }
